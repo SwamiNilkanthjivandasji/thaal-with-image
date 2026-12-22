@@ -2,6 +2,7 @@ const { chapters, foods, order } = window.thaalData;
 const chapterNav = document.querySelector('#chapter-nav');
 const verseContainer = document.querySelector('#verses');
 const foodList = document.querySelector('#food-list');
+const foodCount = document.querySelector('#food-count');
 const emptyList = document.querySelector('#empty-list');
 const search = document.querySelector('#search');
 const chapterFilter = document.querySelector('#chapter-filter');
@@ -53,10 +54,17 @@ dialog.addEventListener('click', event => {
 });
 
 const chapterFoodIds = new Map();
+const chapterPanels = new Map();
 chapters.forEach((chapter, index) => {
   const chapterId = 'thaal-' + (index + 1);
   const anchor = document.createElement('a');
   anchor.href = '#' + chapterId;
+  anchor.addEventListener('click', event => {
+    if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (location.hash !== anchor.hash) history.pushState(null, '', anchor.hash);
+    showLinkedChapter(false);
+  });
   const number = document.createElement('span');
   number.textContent = 'થાળ ' + chapter.number;
   const name = document.createElement('strong');
@@ -68,7 +76,7 @@ chapters.forEach((chapter, index) => {
   const group = document.createElement('section');
   group.className = 'chapter';
   group.id = chapterId;
-  const heading = document.createElement('h3');
+  const heading = document.createElement('h2');
   heading.textContent = chapter.title;
   heading.id = chapterId + '-title';
   group.setAttribute('aria-labelledby', heading.id);
@@ -112,9 +120,45 @@ chapters.forEach((chapter, index) => {
     group.append(row);
   }
   if (index === 0 && foods['146']) used.add('146');
+  const pager = document.createElement('nav');
+  pager.className = 'chapter-pager';
+  pager.setAttribute('aria-label', 'બીજો થાળ વાંચો');
+  for (const [neighbor, label] of [[index - 1, '← પાછલો થાળ'], [index + 1, 'આગળનો થાળ →']]) {
+    if (!chapters[neighbor]) continue;
+    const link = document.createElement('a');
+    link.href = '#thaal-' + (neighbor + 1);
+    if (neighbor > index) link.className = 'chapter-next';
+    link.textContent = label;
+    pager.append(link);
+  }
+  group.append(pager);
   chapterFoodIds.set(chapterId, { used, chapterTerms });
+  chapterPanels.set(chapterId, { anchor, group });
   verseContainer.append(group);
 });
+
+let activeChapterId;
+function showLinkedChapter(scrollToTarget) {
+  const targetId = location.hash.slice(1);
+  const chapterMatch = targetId.match(/^(thaal-\d+)(?:-verse-.+)?$/);
+  const linkedChapterId = chapterMatch?.[1];
+  let chapterId = activeChapterId || 'thaal-1';
+  if (chapterPanels.has(linkedChapterId)) chapterId = linkedChapterId;
+  if (!targetId || targetId.startsWith('verse-')) chapterId = 'thaal-1';
+  if (chapterId === activeChapterId) return;
+  activeChapterId = chapterId;
+  for (const [id, { anchor, group }] of chapterPanels) {
+    const active = id === chapterId;
+    group.hidden = !active;
+    if (active) anchor.setAttribute('aria-current', 'true');
+    else anchor.removeAttribute('aria-current');
+  }
+  if (scrollToTarget && (linkedChapterId || targetId.startsWith('verse-'))) {
+    requestAnimationFrame(() => document.getElementById(targetId)?.scrollIntoView());
+  }
+}
+showLinkedChapter(true);
+window.addEventListener('hashchange', () => showLinkedChapter(true));
 
 const cards = order.map(id => {
   const food = foods[id];
@@ -152,8 +196,12 @@ function filterGallery() {
     if (!button.hidden) visible++;
   }
   emptyList.hidden = visible > 0;
+  foodList.hidden = visible === 0;
+  foodCount.textContent = galleryNumber.format(visible) + ' વાનગીઓ';
   foodList.scrollTop = 0;
 }
+const galleryNumber = new Intl.NumberFormat('gu-u-nu-gujr');
 search.addEventListener('input', filterGallery);
 chapterFilter.addEventListener('change', filterGallery);
 pendingOnly.addEventListener('change', filterGallery);
+filterGallery();

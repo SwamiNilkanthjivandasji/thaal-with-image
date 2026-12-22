@@ -1,0 +1,261 @@
+{
+  "tool": "OpenAI ImageGen",
+  "images": [
+    {
+      "file": "images/hero.webp",
+      "prompt": "Photorealistic Gujarati Krishna offering on engraved brass thaal, with dal, rice, kheer, okra, rotli, laddus, and jalebi, on burgundy cloth with marigold petals and a diya."
+    },
+    {
+      "file": "images/generated/13.webp",
+      "prompt": "White porous Gujarati patasa sugar drops in a brass plate."
+    },
+    {
+      "file": "images/generated/19.webp",
+      "prompt": "Roasted chickpeas coated with a thin opaque white sugar shell."
+    },
+    {
+      "file": "images/generated/24.webp",
+      "prompt": "Saffron and ghee sweet basmati biranj with raisins and charoli."
+    },
+    {
+      "file": "images/generated/54.webp",
+      "prompt": "Fried slices of purple ratalu with violet interiors and browned edges."
+    },
+    {
+      "file": "images/generated/86.webp",
+      "prompt": "Plain cooked white rice with warm lightly sweetened milk."
+    },
+    {
+      "file": "images/generated/106.webp",
+      "prompt": "Translucent chunks of loose mishri rock sugar."
+    },
+    {
+      "file": "images/generated/117.webp",
+      "prompt": "Plain flattened rice partly soaked in yogurt beside crumbled jaggery."
+    },
+    {
+      "file": "images/generated/119.webp",
+      "prompt": "Thin strips of pickled bamboo shoots with mustard and red chili."
+    },
+    {
+      "file": "images/generated/121.webp",
+      "prompt": "Thin, curled, fried pieces of dried green vegetables as kachari."
+    },
+    {
+      "file": "images/generated/130.webp",
+      "prompt": "Fine white table salt in a small earthen bowl."
+    },
+    {
+      "file": "images/generated/132.webp",
+      "prompt": "Water in a small brass drinking bowl."
+    },
+    {
+      "file": "images/generated/135.webp",
+      "prompt": "Young chickpea stem tips with serrated leaflets, the raw greens for chanechi."
+    },
+    {
+      "file": "images/generated/137.webp",
+      "prompt": "Small dark brown to black Indian mustard seeds."
+    },
+    {
+      "file": "images/generated/141.webp",
+      "prompt": "A plain glass full of milk."
+    },
+    {
+      "file": "images/generated/143.webp",
+      "prompt": "A pea-sized amount of white paan chuna paste on a saucer beside a betel leaf."
+    },
+    {
+      "file": "images/generated/85.webp",
+      "prompt": "A small brass bowl of Gujarati plain sweet dahi bhaat for a devotional thaal: cooked white rice grains gently mixed with thick plain white yogurt and white sugar on top. Natural soft grain texture, no tempering, no red chilies, no herbs, no nuts, no fruit or colorful garnish. A Gujarati home offering."
+    },
+    {
+      "file": "images/generated/92.webp",
+      "prompt": "Gujarati adu nu athanu, light sour ginger pickle with fresh straw-yellow ginger cut into very thin matchsticks lightly coated in cloudy lemon juice and salt, a few very fine ginger shreds naturally visible. A small lightly reflective brass condiment bowl. No garlic, no onion, no turmeric roots or carrot."
+    },
+    {
+      "file": "images/generated/109.webp",
+      "prompt": "Traditional Gujarati paan beeda on a plain brass saucer, two green betel leaves folded into small neat triangular parcels, a single dried brown clove visibly pinned through the center of each as a fastener, no cherries, no garnish, no branding and no smoking-related objects."
+    },
+    {
+      "file": "images/generated/110.webp",
+      "prompt": "Plain dried Indian supari for a historical betel leaf offering, with clean sliced small cream-and-brown chips of dried areca nut, a lightly marbled beige and dark woodgrain brown interior, loose in a little terracotta saucer. No red coating, no packaging, no foil."
+    },
+    {
+      "file": "images/generated/114.webp",
+      "prompt": "Loose dried orange-russet and light orange mace blades, the ribbon-like arils of nutmeg with flattened lacy finger-shaped strands, on a tiny aged brass plate. No whole nutmeg, no packaging, no other spices."
+    },
+    {
+      "file": "images/generated/116.webp",
+      "prompt": "Historic Kathiawadi Gujarati Hariso, a white sweet made from fine rice flour cooked with milk and ghee. Smooth cohesive thick spoonable ivory rice-flour sweet, satiny and glossy, absolutely no visible whole rice grains, no semolina texture. Show the surface and one soft scoop mark with a small brass spoon at the edge. Served modestly in a small vintage brass katori. No nuts or garnish."
+    },
+    {
+      "file": "images/generated/124.webp",
+      "prompt": "A historical Gujarati sweet called gagan ganthiya. A modest heap of short craggy ridged finger-shaped wheat-flour ganthiya, deep-fried to pale gold, then dipped in thin clear sugar syrup. A subtle glossy translucent sugar coat visible over the grooves. Short thicker irregular sticks, no garnish or other foods. On a small aged brass plate."
+    },
+    {
+      "file": "images/generated/138.webp",
+      "prompt": "Traditional Gujarati keri no bolo, a brined raw mango pickle. In a small clear squat glass jar and shallow clear bowl show pale green raw mango wedges with the deep green peel attached submerged in transparent slightly yellow salty sour brining liquid, no oil, no red masala or chili powder and very little seasoning. Unmistakable raw mango chunks. No labels."
+    },
+    {
+      "file": "images/generated/139.webp",
+      "prompt": "A bowl of plain cooked Gujarati Pankhali style short fine-grain aromatic white rice, loosely piled with separated delicate cooked kernels that are short and slender. Small brass bowl with a few short fine raw white rice grains at the side. no vegetables, no dal, no pooling liquid, no spices or garnish."
+    },
+    {
+      "file": "images/generated/145.webp",
+      "prompt": "A historical Gujarati betel leaf preparation ingredient, a small teaspoon mound of finely ground light tan aromatic spice powder next to one plain green betel leaf and a whole clove. Small antique brass saucer. The powder is finely ground, not candied or colorful. No cigarettes, labels or packaging."
+    },
+    {
+      "file": "images/generated/150.webp",
+      "prompt": "Traditional Indian sesame revdi, many small flat pale ivory disks about 1.5 cm across, each thickly covered in visible whole white sesame seeds and held together with a thin sugar syrup. Tiny coins, no cracks, no nuts or packaging. Piled on a brass plate."
+    },
+    {
+      "file": "images/generated/155.webp",
+      "prompt": "Gujarati home-style plain wheat flour halwa, dark tan roasted wheat flour and ghee sweet, with a soft thick scoop shape that shows the fine crumb; plain with no nuts in a small brass dish."
+    },
+    {
+      "file": "images/generated/174.webp",
+      "prompt": "Fresh tender green wheat kernels (Indian gehun ka ponk), the dehusked fresh spring-green soft wheat kernels still oval and with their wheat crease, lightly roasted and heaped in a brass bowl, with a few green unripe wheat heads placed off to one side. No sorghum or chickpeas."
+    },
+    {
+      "file": "images/generated/190.webp",
+      "prompt": "Indian roasted split Bengal gram, Gujarati daliya/daria dal, tiny flat golden yellow chickpea halves and clearly visible flat cut surfaces, loose pile in a small brass bowl, dry, no skins or spices."
+    },
+    {
+      "file": "images/generated/196.webp",
+      "prompt": "A dish of chopped tender mustard greens (sarson saag), plainly cooked Gujarati rai ni bhaji stirred until dark green and soft, with a few toasted cumin seeds visible, in small brass bowl. A few fresh serrated mustard leaves beside it for identification, no cream."
+    },
+    {
+      "file": "images/generated/201.webp",
+      "prompt": "Plain whole ivory cashew kernels, not cashew apples, clean close-up of curved cashew nuts in a small unlabelled brass bowl."
+    },
+    {
+      "file": "images/generated/211.webp",
+      "prompt": "Several whole dried red Indian chilies, deep red wrinkly thin chilies with dry stems in a brass saucer, no fresh green peppers."
+    },
+    {
+      "file": "images/generated/218.webp",
+      "prompt": "Fresh raw turmeric rhizomes, several small ochre finger-shaped whole roots and two pieces cut across showing bright natural orange interiors, on a brass plate. No powder."
+    },
+    {
+      "file": "images/generated/219.webp",
+      "prompt": "Freshly pressed yellow lemon juice, no ice, in a tiny clear kitchen bowl next to a cut yellow lemon, a subtle hint of pulp. No water or garnish."
+    },
+    {
+      "file": "images/generated/220.webp",
+      "prompt": "Loose dried whole coriander seeds, several beige small round ridged coriander seed globes in a small brass saucer close-up, no coriander leaves."
+    },
+    {
+      "file": "images/generated/222.webp",
+      "prompt": "Loose dried cumin seeds (Indian jeera), brown narrow ridged seeds, tiny scale on brass spoon. No black seeds."
+    },
+    {
+      "file": "images/generated/223.webp",
+      "prompt": "Loose tiny ajwain carom seeds, muted grey green ridged oval Indian carom seeds in a small wooden saucer, macro to show fine botanical details."
+    },
+    {
+      "file": "images/generated/224.webp",
+      "prompt": "Pale buff fine ground dried ginger powder, Indian sonth, in a brass spice saucer with one small piece of dry ginger rhizome. No orange turmeric or other spices."
+    },
+    {
+      "file": "images/generated/246.webp",
+      "prompt": "Plain white Indian puffed rice mamra, heaps of airy elongated dry white grains only, without spices or nuts in a small brass bowl."
+    },
+    {
+      "file": "images/generated/248.webp",
+      "prompt": "White hulled sesame seeds, small off-white flattened oval seeds alone in a little brass katori, macro showing subtle surface sheen."
+    },
+    {
+      "file": "images/generated/249.webp",
+      "prompt": "One pale yellow cooked or roasted maize corn cob with golden kernels and a folded-back green husk on a brass plate. No butter or garnish."
+    },
+    {
+      "file": "images/generated/253.webp",
+      "prompt": "Fresh gunda / lasoda fruits of Cordia dichotoma, many small round or slightly oval luminous light green unripe glue berries about 1.5 cm long, with a small distinctive persistent green cup-shaped calyx at the stem end, a few on short stems and the rest in a little brass bowl. They are not guavas or grapes."
+    },
+    {
+      "file": "images/generated/256.webp",
+      "prompt": "Indian wood apple fruit, Limonia acidissima, Gujarat kothu: spherical rough ash-brown woody shell with one half split open revealing characteristic sticky dark brown pulp with many tiny seeds. One whole and one cut half on warm linen. No orange bael, no green peel."
+    },
+    {
+      "file": "images/generated/263.webp",
+      "prompt": "Fresh green Indian chili peppers: slender green chili pods with glossy green skin and attached stems, on an unlabelled brass plate."
+    },
+    {
+      "file": "images/generated/264.webp",
+      "prompt": "A fresh bunch of true coriander / cilantro leaves (Coriandrum sativum): little flat lobed leaflets and soft bright green stems. No parsley. Centered."
+    },
+    {
+      "file": "images/generated/265.webp",
+      "prompt": "Fresh Indian spearmint / pudina green leaves with wrinkled surfaces and serrated edges on a brass saucer. No other herbs."
+    },
+    {
+      "file": "images/generated/270.webp",
+      "prompt": "Fresh ginger root and a few thin slices showing pale straw yellow cross section and fibrous interior and tan skin. No turmeric."
+    },
+    {
+      "file": "images/generated/321.webp",
+      "prompt": "Clear pale greenish yellow filtered cooking liquid from gently boiled whole mung beans, for the historic Gujarati thaal term magjal. Serve just the liquid without whole or split beans in a small brass bowl, with a few uncooked whole green mung beans on the linen beside it for identification. No other food."
+    },
+    {
+      "file": "images/generated/332.webp",
+      "prompt": "Traditional western Indian temple offering Thor (Thora), based on the Gujarati dictionary: one whole thick fried round maida flour flatbread with visibly flaky layered rounded edge, deep pale golden fried biscuit-like surface, lightly coated in clear sugar syrup, with one cut piece showing dense flaky interior, on small brass plate. No nuts or colored icing."
+    },
+    {
+      "file": "images/generated/339.webp",
+      "prompt": "A small brass katori of a transparent simple clear sugar-water Gujarati thaal drink, next to a pinch of white rock sugar crystals placed outside the bowl, no garnish, no lemon. Visible clear liquid level."
+    },
+    {
+      "file": "images/generated/340.webp",
+      "prompt": "A small brass drinking cup holding cloudy pale yellow fresh lemon water with a very small visible pinch of ground black pepper dispersed at the surface, and a lemon wedge and four black peppercorns beside the cup. Gujarati lemon-and-pepper water. No herbs."
+    },
+    {
+      "file": "images/generated/341.webp",
+      "prompt": "Gujarati fresh turmeric pickle, peeled raw orange turmeric cut into thin orange matchsticks, glistening in a clear golden mustard-oil coating with a few dark mustard seeds. A small brass katori, no carrot or chile peppers."
+    },
+    {
+      "file": "images/generated/349.webp",
+      "prompt": "Traditional sattu, finely ground roasted gram flour, a small heap of beige slightly coarse powder in a little brass plate and a few toasted split chickpeas beside it, no garnish."
+    },
+    {
+      "file": "images/generated/350.webp",
+      "prompt": "Gujarati purple yam pakora, small irregular slices purple yam fried in a thin crisp chickpea flour batter, one broken open showing violet ratalu interior. Brass plate."
+    },
+    {
+      "file": "images/generated/353.webp",
+      "prompt": "Whole dried fenugreek seeds, small angular yellow-brown methi seeds, a small mound in an unlabelled brass spice saucer. No liquid."
+    },
+    {
+      "file": "images/generated/354.webp",
+      "prompt": "Traditional Gujarati offering, the rich thin set top cream layer of full-fat plain homemade yogurt (dahi ni tar). Show a spoon lifting a little of the creamy slightly pale ivory skin from the top of a small brass bowl of set dahi. No sugar crystals, herbs or nuts."
+    },
+    {
+      "file": "images/generated/356.webp",
+      "prompt": "Loose dill seeds, Indian Gujarati suva na dana, tiny flat tan oval seeds with the pale flattened rims and narrow central brown ridges typical of dried dill seeds. On a small plain brass spice spoon, no other herbs."
+    },
+    {
+      "file": "images/generated/357.webp",
+      "prompt": "Gujarati tender pearl millet ponk, small round soft fresh pale-green pearl millet grains lightly roasted, served loosely in a small brass bowl, a green immature pearl millet cylindrical ear off to one side. Natural grain shape, no spices or garnish."
+    },
+    {
+      "file": "images/generated/361.webp",
+      "prompt": "Gujarati patra, tightly rolled colocasia leaves with gram flour spice paste, steamed and sliced into discs with unmistakable dark green and beige spiral center, on brass plate. no chickpeas or chutney."
+    },
+    {
+      "file": "images/generated/173.webp",
+      "prompt": "Gujarati sakar raab, made with roasted wheat flour, ghee and white cane sugar, in a simple brass bowl."
+    },
+    {
+      "file": "images/generated/193.webp",
+      "prompt": "Gujarati jowar na papad, exactly the fried sorghum flour khichiya style in the documented Gujarati recipe. A modest stack of thin irregular round sun-dried sorghum wafers already fried, cream and light golden with clearly blistered bubbly crisp surface, a little folded at the edges, one pale unfried thin round behind the stack. Small unlabelled brass plate, window light and warm ivory linen. No dal, rice grains, wheat bread, text, logos, hands or watermark."
+    },
+    {
+      "file": "images/generated/308.webp",
+      "prompt": "Create one natural, editorial documentary food photograph representing Gujarati kochala (કોચલાં) as an old lexicon gloss of sun-dried pieces of chibhda, a large pale-fleshed Gujarati cooking cucumber or long melon. Show only a modest pile of about ten thin, irregular, flat, slightly curled and wrinkled pale straw and olive-edged dried long-melon crescents sitting on a small unadorned shallow brass thali in neutral warm window light. Slightly translucent desiccated flesh with some pale rim, mostly seedless slices, matte, visibly dry and shriveled. This should look like a humble historical sun-dried vegetable ingredient, no fried crisps or chips, no spices, no oil, no garnish, no fresh produce, no plate of cooked food, no flowers, no writing or labels. A simple natural photograph, warm cream cotton in background, 4:3 landscape medium close-up with entire dish visible."
+    },
+    {
+      "file": "images/generated/346.webp",
+      "prompt": "Gujarati moth flour rotlo, coarse rustic single-grain round flatbread based on a traditional account from Jetalpur."
+    }
+  ]
+}

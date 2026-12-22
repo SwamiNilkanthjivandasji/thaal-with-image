@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#471824">
+<title>શ્રી હરિના ચાર થાળ</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="thaal-data.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="masthead" id="top">
+  <div class="shell masthead-inner">
+    <a class="brand" href="#top"><span aria-hidden="true">✦</span> શ્રી હરિનો થાળ</a>
+    <nav aria-label="પેજમાં જાઓ"><a href="#lyrics">થાળનાં પદ</a><a href="#foods">વાનગીઓ</a></nav>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="title">
+    <div class="shell hero-inner">
+      <div>
+        <p class="eyebrow"><span></span> શ્રી હરિના ચાર થાળ</p>
+        <h1 id="title">અવિનાશી<br>આવોરે<span>.</span></h1>
+        <p class="subtitle">જમવા કૃષ્ણ હરિ</p>
+        <p class="intro">ચારેય થાળ વાંચો અને વાનગીના નામ પર ક્લિક કરીને તેનો ફોટો જુઓ.</p>
+        <a class="primary" href="#lyrics">થાળ પસંદ કરો <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-frame"><img src="images/hero.webp" width="1100" height="1100" alt="પિત્તળના થાળમાં દાળ, ભાત, રોટલી, શાક અને મીઠાઈની રજૂઆત"></figure>
+    </div>
+  </section>
+  <div class="shell content" id="lyrics">
+    <section class="reader" aria-labelledby="lyrics-title">
+      <header class="section-head">
+        <p class="eyebrow"><span></span> થાળસંગ્રહ</p>
+        <h2 id="lyrics-title">થાળનાં પદ</h2>
+      </header>
+      <nav class="chapter-nav" id="chapter-nav" aria-label="થાળ પસંદ કરો"></nav>
+      <template id="first-thaal-jumps">
+      <nav class="jumps" aria-label="પહેલા થાળના વિભાગો">
+        <a href="#verse-1">આવકાર</a><a href="#verse-11">મીઠાઈ અને ફરસાણ</a><a href="#verse-31">શાક અને અથાણાં</a><a href="#verse-44">દાળ અને ભાત</a><a href="#verse-52">મુખવાસ</a>
+      </nav>
+      </template>
+      <div id="verses"></div>
+      <noscript><p>વાનગીઓના ફોટા જોવા JavaScript ચાલુ કરો. <a href="thaal.txt">મૂળ લખાણ વાંચો</a></p></noscript>
+    </section>
+    <aside class="gallery" id="foods" aria-labelledby="foods-title">
+      <header class="section-head"><p class="eyebrow"><span></span> થાળમાં પીરસેલું</p><h2 id="foods-title">વાનગીઓ</h2></header>
+      <label class="sr-only" for="chapter-filter">થાળ પ્રમાણે વાનગીઓ જુઓ</label>
+    <select id="chapter-filter"><option value="">બધા થાળ</option></select>
+    <label class="sr-only" for="search">વાનગી શોધો</label>
+      <input type="search" id="search" placeholder="વાનગી શોધો…" autocomplete="off">
+      <label class="pending-filter"><input type="checkbox" id="pending-only"> ફક્ત બાકી ફોટાવાળાં નામ</label>
+    <div id="food-list" class="food-list"></div>
+      <p id="empty-list" hidden>આ નામની વાનગી મળી નથી.</p>
+    </aside>
+  </div>
+</main>
+<footer><div class="shell footer-inner"><span>✦ &nbsp; શ્રી હરિનો થાળ</span><a href="thaal.txt">મૂળ લખાણ</a><a href="#top">ઉપર જાઓ ↑</a></div></footer>
+<dialog id="photo-dialog" aria-labelledby="dish-title">
+  <button class="close" type="button" aria-label="ફોટો બંધ કરો" autofocus>×</button>
+  <img id="dish-image" alt="" hidden>
+  <div class="dish-info">
+    <p class="eyebrow" id="dish-meta"></p>
+    <h2 id="dish-title"></h2>
+    <p id="dish-note" hidden></p>
+    <a id="dish-source" target="_blank" rel="noopener noreferrer" hidden>ફોટાનો સ્રોત ↗</a>
+    <a id="dish-reference" target="_blank" rel="noopener noreferrer" hidden>વાનગી વિશે ↗</a>
+    <a id="dish-reference-extra" target="_blank" rel="noopener noreferrer" hidden>વધુ માહિતી ↗</a>
+  </div>
+</dialog>
+</body>
+</html>
+

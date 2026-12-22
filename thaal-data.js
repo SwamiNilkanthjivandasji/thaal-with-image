@@ -1696,7 +1696,8 @@ window.thaalData = {
       "name": "કટેરાં",
       "category": "અથાણું",
       "reference": "https://www.svg.org/wp-content/themes/svg-new/book/Nishkulanand%20Kavya.pdf#page=255",
-      "note": "છાપેલા જૂના પાઠ મુજબ કટેરાં એક જાતનું અથાણું છે. તેનો મુખ્ય ઘટક કે બનાવટ સ્પષ્ટ નથી."
+      "note": "જૂના થાળની પાદટીપ અને બૃહદ ગુજરાતી કોશ બંનેમાં ‘કટેર’ એક જાતનું અથાણું છે. તેનો મુખ્ય ઘટક કે બનાવટ સ્પષ્ટ નથી.",
+      "referenceExtra": "https://jainqq.org/explore/016072/443"
     },
     "320": {
       "name": "કુરકરમલડો",
@@ -2027,9 +2028,13 @@ window.thaalData = {
     },
     "326": {
       "name": "ગુદલીના ચણા",
-      "category": "કઠોળ",
+      "category": "ધાન્ય",
       "reference": "https://www.svg.org/wp-content/themes/svg-new/book/Nishkulanand%20Kavya.pdf#page=257",
-      "note": "છાપેલા પાઠમાં ‘ગુદલી કે ગુંદળી જુવારનો પોંક’ એવો ઉલ્લેખ છે. ખાસ ગુદલી જાતનો પ્રમાણિત ફોટો મળ્યો નથી."
+      "note": "‘હરિસ્મૃતિ’ની પાદટીપ મુજબ આ ગુદલી અથવા ગુંદળી જુવારનો પોંક છે. ICRISATમાં કચ્છની ગુંદળી જુવાર IS 8326 તરીકે નોંધાયેલી છે. ચિત્ર પરંપરાગત રીતે શેકેલા કોમળ જુવારના દાણા દર્શાવે છે.",
+      "query": "ગુદલી ગુંદળી જુવાર પોંક gundhli sorghum ponk",
+      "referenceExtra": "https://genebank.icrisat.org/IND/PassportSummary?ID=IS+8326",
+      "file": "images/generated/326.webp",
+      "generated": true
     },
     "249": {
       "name": "મકાઈ",
@@ -2141,8 +2146,11 @@ window.thaalData = {
       "name": "થેગ",
       "category": "કંદ",
       "reference": "https://www.gujaratilexicon.com/dictionary/gujarati-to-gujarati-translation/%E0%AA%A5%E0%AB%87%E0%AA%97/",
-      "note": "શબ્દકોશમાં થેગ માટે કંદ, ભાજી અને ધાન્ય એમ અનેક અર્થ છે. થાળની પાદટીપ ભાજી કે ધાન્યની સંભાવના આપે છે.",
-      "referenceExtra": "https://www.svg.org/wp-content/themes/svg-new/book/Nishkulanand%20Kavya.pdf#page=257"
+      "note": "થેગ કે થેકનો એક પ્રાદેશિક અર્થ કંદમાંથી મળતા દાણા છે. તસવીરમાં સૌરાષ્ટ્રના ઘેડ અને ખારાઘોડા વિસ્તારમાં ઓળખાતા થેકના દાણા દેખાય છે. શબ્દકોશમાં બીજા અર્થ પણ નોંધાયેલા છે. ફોટો Preet 1995 (CC BY-SA 4.0). વેબ માટે માપ અને ફોર્મેટ બદલ્યાં છે.",
+      "referenceExtra": "https://gu.wikipedia.org/wiki/%E0%AA%A5%E0%AB%87%E0%AA%95",
+      "query": "થેગ થેક થેગી કંદ theg thek saurashtra",
+      "file": "images/curated/329.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Root_Vegetable_of_Gujarat_found_in_Kharaghoda_Desert_and_Beach_of_Ghed,_Saurashtra.jpg"
     },
     "336": {
       "name": "ચંદ પોળી",
@@ -2190,14 +2198,14 @@ window.thaalData = {
       "name": "ભોયંકી",
       "category": "ફળ",
       "reference": "https://www.anirdesh.com/kirtan/index.php?lang=GU&no=159&part=1",
-      "note": "અન્ય થાળપાઠમાં પણ આ નામ છે. તે કયા ફળ કે વાનગી માટે છે તે પુષ્ટિ થઈ નથી.",
+      "note": "એક કીર્તનપાઠમાં ‘ભોયકી’ જોડણી છે અને તે નારંગી તથા મોસંબીની સાથે આવે છે. તેનું ચોક્કસ ફળ કે જાત ઓળખાઈ નથી.",
       "referenceExtra": "https://www.swaminarayanworld.net/node/1641"
     },
     "331": {
       "name": "લંબી ચંબી",
       "category": "ફળ",
       "reference": "https://www.anirdesh.com/kirtan/index.php?lang=GU&no=159&part=1",
-      "note": "અન્ય થાળપાઠમાં પણ આ નામ છે. તેની સામગ્રી કે ચોક્કસ ઓળખ મળી નથી.",
+      "note": "અન્ય થાળપાઠમાં ‘લાંબી ચંબી’ ફળોની પંક્તિમાં આવે છે. એ પંક્તિમાં ખાટા અને મીઠા સ્વાદનો ઉલ્લેખ પણ છે. ચોક્કસ ફળ પુષ્ટિ થયું નથી.",
       "referenceExtra": "https://www.swaminarayanworld.net/node/1641"
     },
     "267": {
@@ -2243,9 +2251,9 @@ window.thaalData = {
     "188": {
       "name": "જીરાસાઈ ભાત",
       "category": "ભાત",
-      "note": "જૂના શબ્દાર્થમાં જીરાસાઈને એક પ્રકારના ચોખા કહ્યા છે. જીરું નાખેલા ભાત અને આજના જીરાસર ચોખાથી તેની સમાનતા પુષ્ટિ થઈ નથી.",
+      "note": "કીર્તનના શબ્દાર્થમાં જીરાસાઈ એક જાતના ચોખા છે. જૂની ગુજરાતી ખાદ્યપરંપરામાં જીરાસાળ અને કૃષિ નોંધમાં Jirasal 280 નામ મળે છે. થાળના જીરાસાઈ સાથે તેની સમાનતા પુષ્ટિ થઈ નથી.",
       "reference": "https://www.anirdesh.com/kirtan/glossary.php",
-      "referenceExtra": "https://www.anirdesh.com/kirtan/index.php?lang=GU&no=159&part=1"
+      "referenceExtra": "https://www.genesys-pgr.org/10.18730/1PJ24"
     },
     "333": {
       "name": "ગલકારી",

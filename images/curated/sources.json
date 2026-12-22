@@ -742,5 +742,12 @@
   "315": {
     "file": "images/curated/315.webp",
     "source": "https://www.jbsd.in/Vol%205%20No%201%20Jan%202014/Ashwini%2019-23.pdf#page=3"
+  },
+  "329": {
+    "file": "images/curated/329.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Root_Vegetable_of_Gujarat_found_in_Kharaghoda_Desert_and_Beach_of_Ghed,_Saurashtra.jpg",
+    "creator": "Preet 1995",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "Resized and converted to WebP"
   }
 }

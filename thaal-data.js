@@ -3,27 +3,32 @@ window.thaalData = {
     "1": {
       "name": "મોતૈયા લાડુ",
       "category": "મીઠાઈ",
-      "query": "motichoor laddu",
-      "file": "images/001-motichoor-laddu.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Motichoor_Laddu.jpg"
+      "query": "મોતિયા લાડુ મોતીયા લાડવા લીસા લાડુ motaiya motiya lisa ladoo",
+      "file": "images/generated/motaiya-ladu.webp",
+      "note": "કાઠિયાવાડી બનાવટમાં ચણાના લોટના મૂઠિયા તળીને તેનો ઝીણો ભૂકો ખાંડની ચાસણીમાં ભેળવી લીસા લાડુ વાળે છે. ચિત્રમાં એ લીસી સપાટી અને અંદરનો ઝીણો ભૂકો દેખાય છે.",
+      "reference": "https://cookpad.com/in-gu/recipes/10756895",
+      "referenceExtra": "https://easst.swaminarayan.faith/media/3719/satsangi-jivan-4.pdf#page=68",
+      "generated": true
     },
     "2": {
       "name": "સેવૈયા",
       "category": "મીઠાઈ",
-      "query": "sweet sevaiya vermicelli",
-      "file": "images/curated/2.webp",
-      "source": "https://www.teaforturmeric.com/meethi-seviyan-sweet-vermicelli/",
-      "note": "ફોટામાં મીઠી સેવૈયાની પ્રચલિત બનાવટ છે. કીર્તન શબ્દકોશમાં સેવૈયાનો એક અર્થ લાડુનો પ્રકાર પણ છે.",
-      "reference": "https://www.anirdesh.com/kirtan/glossary.php"
+      "query": "સેવૈયા સેવઈ સેવની મીઠાઈ ઘઉં સેવ sweet sevaiya vermicelli",
+      "file": "images/generated/sevaiya.webp",
+      "note": "‘હરિસ્મૃતિ’ની પાદટીપમાં ઘઉંના લોટની સેવ અને તેના લાડુ, બંને સ્વરૂપ મળે છે. અહીં ઘીમાં શેકીને ગોળ સાથે રાંધેલી મીઠી સેવ દર્શાવી છે.",
+      "reference": "https://www.svg.org/wp-content/themes/svg-new/book/Nishkulanand%20Kavya.pdf#page=253",
+      "referenceExtra": "https://cookpad.com/in-gu/recipes/13485773",
+      "generated": true
     },
     "3": {
       "name": "લાખણસાઈ",
       "category": "મીઠાઈ",
-      "query": "લાખણસાઇ લાખણશી lakhansai boondi ladoo",
-      "note": "જૂના પાઠ અને શબ્દકોશ આને લાડુનો એક પ્રકાર કહે છે. અસલ લાખણસાઈ તરીકે ચકાસેલો ફોટો હજી મળ્યો નથી. અહીં બુંદીના લાડુનું પહેલાનું ઉદાહરણ છે.",
-      "reference": "https://www.gujaratilexicon.com/dictionary/gujarati-to-gujarati-translation/%E0%AA%B2%E0%AA%BE%E0%AA%96%E0%AA%A3%E0%AA%B8%E0%AB%80/",
-      "file": "images/curated/3.webp",
-      "source": "https://cookingfromheart.com/boondi-laddu-boondi-ladoo/"
+      "query": "લાખણસાઈ લાખણસાઇ લાખણસી લાખણશી લાખણુસાઈ lakhansai lakhansi ladoo",
+      "note": "ચણાનો લોટ બાંધીને લાકડિયા ગાંઠિયા જેવા તાર પાડીને તળાય છે. પછી ખાંડની ચાસણી ભેળવી લાડુ વાળવામાં આવે છે. ચિત્રમાં તાર આખા લાડુની સપાટી પર અને કાપેલા લાડુની અંદર દેખાય છે.",
+      "reference": "https://www.svg.org/wp-content/themes/svg-new/book/Nishkulanand%20Kavya.pdf#page=253",
+      "file": "images/generated/lakhansai.webp",
+      "referenceExtra": "https://www.gujaratilexicon.com/dictionary/gujarati-to-gujarati-translation/%E0%AA%B2%E0%AA%BE%E0%AA%96%E0%AA%A3%E0%AA%B8%E0%AB%80/",
+      "generated": true
     },
     "4": {
       "name": "મગદળ",
